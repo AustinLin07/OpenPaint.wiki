@@ -7,5 +7,5 @@
 [Qt Designer Manual](http://doc.qt.io/qt-5/qtdesigner-manual.html)
 
 ### [Drawing and Filling](http://doc.qt.io/qt-5/paintsystem-drawing.html)
-
 ### [Qt SVG](http://doc.qt.io/qt-5/qtsvg-index.html)
+### [Graphics](http://doc.qt.io/qt-5/topics-graphics.html)
